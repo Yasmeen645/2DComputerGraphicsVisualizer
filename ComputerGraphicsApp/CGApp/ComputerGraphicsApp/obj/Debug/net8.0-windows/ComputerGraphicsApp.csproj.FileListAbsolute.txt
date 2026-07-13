@@ -1,0 +1,14 @@
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ComputerGraphicsApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ComputerGraphicsApp.AssemblyInfoInputs.cache
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ComputerGraphicsApp.AssemblyInfo.cs
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ComputerGraphicsApp.csproj.CoreCompileInputs.cache
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\bin\Debug\net8.0-windows\ComputerGraphicsApp.exe
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\bin\Debug\net8.0-windows\ComputerGraphicsApp.deps.json
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\bin\Debug\net8.0-windows\ComputerGraphicsApp.runtimeconfig.json
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\bin\Debug\net8.0-windows\ComputerGraphicsApp.dll
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\bin\Debug\net8.0-windows\ComputerGraphicsApp.pdb
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ComputerGraphicsApp.dll
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\refint\ComputerGraphicsApp.dll
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ComputerGraphicsApp.pdb
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ComputerGraphicsApp.genruntimeconfig.cache
+D:\Users\Yasmen\Downloads\ComputerGraphicsApp\CGApp\ComputerGraphicsApp\obj\Debug\net8.0-windows\ref\ComputerGraphicsApp.dll
