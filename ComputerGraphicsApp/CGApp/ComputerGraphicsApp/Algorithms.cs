@@ -8,7 +8,7 @@ public static class Algorithms
     public static List<StepInfo> DDA(int x1, int y1, int x2, int y2,
                                      out List<(int x, int y)> pixels)
     {
-        var localPixels = new List<(int, int)>(); // استخدام متغير محلي
+        var localPixels = new List<(int, int)>(); 
         var steps_list = new List<StepInfo>();
 
         int dx = x2 - x1;
@@ -18,7 +18,7 @@ public static class Algorithms
         if (steps == 0)
         {
             localPixels.Add((x1, y1));
-            pixels = localPixels; // إسناد القيمة للـ out في النهاية
+            pixels = localPixels; 
             steps_list.Add(new StepInfo("0", x1.ToString(), y1.ToString(), "Single point"));
             return steps_list;
         }
@@ -40,7 +40,7 @@ public static class Algorithms
             y += yInc;
         }
         
-        pixels = localPixels; // إسناد القيمة النهائية
+        pixels = localPixels; 
         return steps_list;
     }
 
@@ -93,7 +93,7 @@ public static class Algorithms
         return steps_list;
     }
 
-    // 3. BRESENHAM CIRCLE - (تم حل مشكلة الـ Local Function هنا)
+    // 3. BRESENHAM CIRCLE
     public static List<StepInfo> BresenhamCircle(int cx, int cy, int r,
                                                   out List<(int x, int y)> pixels)
     {
@@ -106,7 +106,6 @@ public static class Algorithms
 
         steps_list.Add(new StepInfo("Init", "x=0", $"y={r}", $"p = 3-2r = {p}"));
 
-        // الـ Local Function بتستخدم localPixels دلوقتي فمفيش Error
         void Plot8(int px, int py)
         {
             localPixels.Add((cx + px, cy + py));
@@ -135,7 +134,7 @@ public static class Algorithms
         return steps_list;
     }
 
-    // 4. MIDPOINT ELLIPSE - (تم حل مشكلة الـ Local Function هنا)
+    // 4. MIDPOINT ELLIPSE 
     public static List<StepInfo> MidpointEllipse(int cx, int cy, int rx, int ry,
                                                   out List<(int x, int y)> pixels)
     {
@@ -180,7 +179,7 @@ public static class Algorithms
         return steps_list;
     }
 
-    // 5. TRANSFORMATIONS (تم تعديل الـ out بنفس الطريقة لضمان الاستقرار)
+    // 5. TRANSFORMATIONS 
     public static List<StepInfo> Translation(List<(double x, double y)> pts, double tx, double ty, out List<(double x, double y)> result)
     {
         var localRes = new List<(double, double)>();
