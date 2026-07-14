@@ -11,7 +11,6 @@ public class MainForm : Form
     private static readonly Color ColEllip  = Color.FromArgb(255, 120, 200);
     private static readonly Color ColOrig   = Color.FromArgb(255, 220,  80);
     private static readonly Color ColTrans  = Color.FromArgb( 80, 220, 255);
-    // متغير لحفظ آخر وضع للنقط المترسمة
     private List<(double x, double y)> _currentPoints = new List<(double x, double y)>();
 
     private readonly CanvasPanel _canvas = new();
@@ -267,7 +266,7 @@ public class MainForm : Form
         paramsRow.Controls.AddRange(new Control[] { _lp1, _tp1, _lp2, _tp2 });
         panel.Controls.Add(paramsRow);
     
-        y += 80; // دلوقتي نزود الـ y عشان الزرار يترسم تحتهم كلهم
+        y += 80; 
 
         _lp1.SetBounds(10, y + 3, 70, 20);
         _lp1.ForeColor = Color.FromArgb(160, 180, 220);
@@ -282,8 +281,8 @@ public class MainForm : Form
             string selected = _tType.SelectedItem?.ToString() ?? "";
             bool isReflection = selected == "Reflection";
         
-            reflRow.Visible = isReflection;     // يظهر بس في الـ Reflection
-            paramsRow.Visible = !isReflection; // يظهر في كل حاجة ماعدا الـ Reflection
+            reflRow.Visible = isReflection;     
+            paramsRow.Visible = !isReflection; 
         
             UpdateTransformParams();
             
@@ -403,14 +402,10 @@ private void RunTransformation(string? reflAxis)
         default: return;
     }
 
-    // 5. تحديث الذاكرة بالنتيجة الجديدة
     _currentPoints = result;
-
-    // 6. تحديث الـ TextBox (مسح القديم تماماً ووضع الجديد فقط)
-    _tPoints.Clear(); // تأكيد مسح المربع
+    _tPoints.Clear();  
     _tPoints.Text = string.Join("; ", _currentPoints.Select(p => $"{p.x:F1},{p.y:F1}"));
 
-    // 7. رسم الشكل "المحول" باللون الأزرق
     DrawPolyline(_currentPoints, ColTrans);
     foreach (var p in _currentPoints) 
         DrawThickPixel(_canvas, (int)Math.Round(p.x), (int)Math.Round(p.y), ColTrans, 3);
@@ -419,15 +414,12 @@ private void RunTransformation(string? reflAxis)
     PopulateGrid(steps, label + " (Composite Step)");
 }
 
-// ضيفي الميثود دي عشان تضيع رسالة الـ Cannot resolve symbol
 private bool ArePointsEqual(List<(double x, double y)> list1, List<(double x, double y)> list2)
 {
-    // لو عدد النقط مختلف يبقى أكيد مش زي بعض
     if (list1.Count != list2.Count) return false;
 
     for (int i = 0; i < list1.Count; i++)
     {
-        // بنقارن الفرق بين الإحداثيات لو أكبر من 0.1 يبقى النقط اتغيرت
         if (Math.Abs(list1[i].x - list2[i].x) > 0.1 || Math.Abs(list1[i].y - list2[i].y) > 0.1)
             return false;
     }
